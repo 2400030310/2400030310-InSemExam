@@ -1,0 +1,75 @@
+how to create react project?
+download and install node]
+open terminal in vscode
+command is --version
+
+npm create vite@latest
+enter project name
+select frame work
+select the variant
+cd project namenpm install
+npm run dev
+===============================================================================================
+what is the componet in react
+component is the building blocks of the project 
+every project is having more than one component
+ex: loginpage,user,admin
+component code is mutable
+-----------------------------------------------------------
+right click on src folder,create a new folder
+the name of the folder is component 
+right click on components folder create a new file
+the name of the file is first.jsx
+
+components are of 2 types:
+1.functional  component
+2.class component
+
+What is react HOOK:
+hooks are used to know the state and behaviour of component
+hooks are used to store
+
+
+
+
+keys must be initialized with one value
+and the values are reference with keys 
+
+ARRAY OF OBJECTS
+
+
+
+
+
+
+WHAT IS PROPS IN REACT?
+prop stands for properties to share the information between the components
+parent data is mutable and child data isimmutable
+
+what is props drilling?
+exchange the information between the child components.
+
+BOOT STRAP IN REACT:
+A platform used to get the readymade front end code 
+how to work with bootstrap?
+we have 2 ways install bootstrap into the project:
+1.npm install bootstrap2.import the CDNof css and js in to index.html
+------------------------------------------------------------------------------------------------------------------------
+
+
+what is routing??
+navigating from one component to another component without refreshing the page is called routing
+to implement routing in the react we are using the command 
+npm install react -router-dom
+in a react routing they are various predefined components are there
+1. <router>...</router> is used to create route
+2.<routes>...</routes> is used to encapsulate the route
+3. <BrowserRouter>...</BrowserRouter> is useed to encapsulate the browse component.
+4. <Link>....</Link> ias used to create link to the component.
+Every route is having two predefined functions for every route
+1. Path
+2.Element
+
+BrowserRouter component must be used in main.jsx
+
+
